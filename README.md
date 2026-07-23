@@ -6,7 +6,7 @@
 
 **A word-level language model that predicts the next word of a sentence in real time, served through an interactive Streamlit app.**
 <p align="center">
-[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://wordpredict-ai.streamlit.app)
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://next-word-predict-ai.streamlit.app)
 
 [![GitHub](https://img.shields.io/badge/View%20Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sahilsharma20/next-word-prediction-lstm)
 </p>
@@ -54,10 +54,20 @@ The project is intentionally end-to-end and readable: data cleaning → tokeniza
 
 ## 🎬 Demo
 
-<div align="center">
-<img src="assets/demo.gif" alt="Next-word prediction demo" width="720"/>
+## 🎬 Demo
 
-<sub>Replace this file once recorded — see <a href="#recording-a-demo-gif">Recording a Demo GIF</a> below.</sub>
+<div align="center">
+
+### 🚀 Live Application
+
+**🔗 https://next-word-predict-ai.streamlit.app**
+
+<br>
+
+<img src="assets/demo.gif" alt="Next Word Prediction Demo" width="800"/>
+
+<sub>Interactive Streamlit application demonstrating real-time next-word prediction using an LSTM-based language model.</sub>
+
 </div>
 
 ---
