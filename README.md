@@ -6,8 +6,9 @@
 
 **A word-level language model that predicts the next word of a sentence in real time, served through an interactive Streamlit app.**
 <p align="center">
-[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://your-app-url.streamlit.app)
-[![GitHub](https://img.shields.io/badge/View%20Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sahilsharma20/your-repo)
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://wordpredict-ai.streamlit.app)
+
+[![GitHub](https://img.shields.io/badge/View%20Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/sahilsharma20/next-word-prediction-lstm)
 </p>
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -289,8 +290,8 @@ This project is licensed under the **MIT License** — see [`LICENSE`](LICENSE) 
 **Sahil**
 Data Scientist / ML Engineer
 
-- GitHub: [@your-username](https://github.com/sahilsharma20/)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/sahilsharma02/)
+- GitHub: [sahilsharma20](https://github.com/sahilsharma20/)
+- LinkedIn: [sahilsharma02/](https://www.linkedin.com/in/sahilsharma02/)
 - Email: sahilsharma68018@gmail.com
 
 ## 📬 Contact Information

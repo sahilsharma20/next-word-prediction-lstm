@@ -1,11 +1,7 @@
-# --- App (app.py) ---
-streamlit
-tensorflow
-h5py
+streamlit==1.60.0
+tensorflow==2.21.0
 numpy
-
-# --- Notebook / training (notebooks/LSTM_Model.ipynb) ---
 pandas
 matplotlib
-seaborn
-notebook
+h5py
+protobuf
