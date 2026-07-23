@@ -1,0 +1,11 @@
+# --- App (app.py) ---
+streamlit
+tensorflow
+h5py
+numpy
+
+# --- Notebook / training (notebooks/LSTM_Model.ipynb) ---
+pandas
+matplotlib
+seaborn
+notebook
