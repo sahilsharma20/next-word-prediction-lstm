@@ -289,9 +289,9 @@ This project is licensed under the **MIT License** — see [`LICENSE`](LICENSE) 
 **Sahil**
 Data Scientist / ML Engineer
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
-- Email: your.email@example.com
+- GitHub: [@your-username](https://github.com/sahilsharma20/)
+- LinkedIn: [your-profile](https://www.linkedin.com/in/sahilsharma02/)
+- Email: sahilsharma68018@gmail.com
 
 ## 📬 Contact Information
 
